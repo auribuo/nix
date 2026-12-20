@@ -12,7 +12,7 @@
 
     ./programs
     ./neovim.nix
-    ./desktop.nix
+    ./desktop
     ./gaming.nix
     ./terminal.nix
     ./dev.nix
