@@ -1,0 +1,9 @@
+keys:
+  - &user_aurelio age12f6uvxgf3qnsen660jspy0r55sn054mla3446j7w5hy0z05zryds2a4l89
+  - &host_VINCI age1kv59v4jfckcprlmqcpmuzmpzl9c4fp5ftus0xcf4apa86p6lufpq86q9rr
+creation_rules:
+  - path_regex: secrets/[^/]+\.(yaml|json|env|ini|bin)$
+    key_groups: 
+      - age:
+          - *user_aurelio
+          - *host_VINCI
