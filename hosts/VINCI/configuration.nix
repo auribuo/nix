@@ -19,7 +19,6 @@
   };
 
   networking = {
-    hostName = "VINCI";
     wireless.enable = true;
     networkmanager = {
       enable = true;

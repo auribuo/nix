@@ -101,6 +101,15 @@
             pob-redux.nixosModules.default
           ];
         };
+        FRANKY = mkHost {
+          hostname = "FRANKY";
+          extraModules = [
+            umbriel.nixosModules.default
+            luciole.nixosModules.default
+            qtengine.nixosModules.default
+            pob-redux.nixosModules.default
+          ];
+        };
       };
     };
 }
