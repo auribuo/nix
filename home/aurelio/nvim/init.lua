@@ -5,21 +5,8 @@ vim.g.have_nerd_font = true
 -- OPTIONS
 require 'options'
 
-local palette = require('palette')
-
-palette.nvim_theme()
-vim.api.nvim_create_user_command("ReloadTheme", function()
-    package.loaded["palette"] = nil
-    palette = require("palette")
-    palette.register_cb(require("plugins.lualine").setup)
-    palette.register_cb(require("plugins.bufferline").setup)
-    palette.nvim_theme()
-end, {})
-
 -- PLUGINS
 require 'plugins'
-palette.register_cb(require("plugins.lualine").setup)
-palette.register_cb(require("plugins.bufferline").setup)
 
 -- AUTOCMDS
 require 'autocmds'

@@ -28,6 +28,8 @@
     };
   };
 
+  home."aurelio".home = import ./home.nix;
+
   services.openssh = {
     enable = true;
     openFirewall = true;
@@ -47,6 +49,11 @@
   };
 
   hardware.bluetooth.enable = true;
+
+  services.logind.settings.Login = {
+    HandleLidSwitchExternalPower = "ignore";
+    HandleLidSwitchDocked = "ignore";
+  };
 
   system.stateVersion = "26.11";
 }

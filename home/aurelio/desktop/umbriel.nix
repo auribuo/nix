@@ -27,6 +27,10 @@
         focus = {
           follows_mouse = "sloppy";
         };
+        touchpad = {
+          tap = true;
+          natural_scroll = true;
+        };
       };
       output = {
         "DP-3" = {

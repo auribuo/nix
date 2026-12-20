@@ -22,7 +22,6 @@ function M.setup()
 
     require('lualine').setup {
         options = {
-            -- theme = palette.lualine_theme(),
             component_separators = { left = '', right = '' },
             section_separators = { left = '', right = '' },
         },

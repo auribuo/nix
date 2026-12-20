@@ -36,6 +36,7 @@
       black
 
       # Others
+      clang
       clang-tools
       tree-sitter
       wakatime-cli

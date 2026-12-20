@@ -21,7 +21,6 @@ function M.setup()
                 return " " .. icon .. count
             end
         },
-        -- highlights = palette.bufferline_theme()
     }
 end
 
