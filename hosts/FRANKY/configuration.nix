@@ -6,6 +6,7 @@
     ../modules/gaming.nix
     ../modules/desktop
     ../modules/jlink.nix
+    ../modules/wireguard.nix
   ];
 
   boot = {
