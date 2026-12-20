@@ -28,7 +28,7 @@
     };
   };
 
-  home."aurelio".home = import ./home.nix;
+  home-manager.users."aurelio" = import ./home.nix;
 
   services.openssh = {
     enable = true;

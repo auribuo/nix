@@ -32,24 +32,6 @@
           natural_scroll = true;
         };
       };
-      output = {
-        "DP-3" = {
-          mode = "1920x1080@164.995";
-          position = [
-            0
-            0
-          ];
-          scale = 1;
-        };
-        "HDMI-A-1" = {
-          mode = "1920x1080@74.973";
-          position = [
-            1920
-            0
-          ];
-          scale = 1;
-        };
-      };
       appearance = {
         prefer_no_csd = true;
         border_width = 2;

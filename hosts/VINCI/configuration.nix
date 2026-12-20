@@ -10,6 +10,8 @@
     ../modules/jlink.nix
   ];
 
+  home-manager.users."aurelio" = import ./home.nix;
+
   boot = {
     loader = {
       systemd-boot.enable = true;
