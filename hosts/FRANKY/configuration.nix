@@ -5,6 +5,7 @@
     ./hardware-configuration.nix
     ../modules/gaming.nix
     ../modules/desktop
+    ../modules/jlink.nix
   ];
 
   boot = {

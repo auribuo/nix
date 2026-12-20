@@ -108,6 +108,7 @@
             luciole.nixosModules.default
             qtengine.nixosModules.default
             pob-redux.nixosModules.default
+            xmclib.nixosModules.default
           ];
         };
       };

@@ -43,6 +43,7 @@ let
       ;
     countdown_seconds = 0.0;
   };
+
 in
 {
   programs.noctalia = {
@@ -101,8 +102,7 @@ in
         };
       };
 
-      # Note: the original value has a leading space (" Munich").
-      location.address = " Munich";
+      location.address = "Munich";
 
       lockscreen = {
         blurred_desktop = true;
@@ -115,7 +115,7 @@ in
         widget_order = [
           "lockscreen-login-box@HDMI-A-1"
           "lockscreen-login-box@DP-3"
-          "lockscreen-widget-0000000000000001"
+          "lockscreen-clock"
           "lockscreen-login-box@sunshine"
         ];
 
@@ -130,7 +130,7 @@ in
           "lockscreen-login-box@HDMI-A-1" = loginBox "HDMI-A-1";
           "lockscreen-login-box@sunshine" = loginBox "sunshine";
 
-          "lockscreen-widget-0000000000000001" = {
+          "lockscreen-clock" = {
             type = "clock";
             output = "DP-3";
             box_height = 176.0;

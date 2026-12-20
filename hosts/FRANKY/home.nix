@@ -22,4 +22,7 @@
       lid_open = "umbriel msg output-enable eDP-1";
     };
   };
+  programs.noctalia.settings.bar.default.end = [ "battery" ];
+  # TODO: fixme
+  # programs.noctalia.settings.lockscreen_widgets.widget."lockscreen-clock".output = lib.mkForce "HDMI-A-1";
 }
