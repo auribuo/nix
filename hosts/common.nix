@@ -82,6 +82,7 @@ in
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIELSPxBKlD6wCtKAy2GXXTiBMcmydkP99xV0vp2NkHfT aurelio@FERMI"
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGbKt84NGwl+BeAJKpgKOv9Amxms5NCi4/8AB235YJTv Auri@MacBook-Air-von-Sebastian.local"
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKjP1KiYBz0/xuPt/wBnfO0+4HLNZo2WhDuZQlURkuQW u0_a700@phone"
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKw1e0cSc39O7Va/KGH2lvXErDeRWDtITkf+5yskC6Eu vinci" # VINCI
     ];
   };
 
@@ -112,6 +113,7 @@ in
       "aurelio_ssh_gitlab" = mkSecret { path = "gitlab"; };
       "aurelio_ssh_github" = mkSecret { path = "github"; };
       "aurelio_ssh_gitsign" = mkSecret { path = "gitsign"; };
+      "aurelio_ssh_vinci" = mkSecret { path = "vinci"; };
 
       "aurelio_openvpn_limitis" = mkSecret {
         path = "limitis.ovpn";

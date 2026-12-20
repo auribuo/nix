@@ -23,6 +23,7 @@ let
     github = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJhtNVYOCgXNoRpJdvvpNpG5BwbdT54eUkw9+kPHzGl3 aurelio@FERMI";
     gitlab = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHz+dZet4mn77C9LA4WKzOhsEQoyExLMKqvsYUmalMYk aurelio@FERMI";
     gitsign = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRVAkWpBm6oGWWQmCLPw6/fGI7xjgGA9cT1Rtul1+Mk aurelio@FERMI";
+    vinci = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKw1e0cSc39O7Va/KGH2lvXErDeRWDtITkf+5yskC6Eu vinci";
   };
 
   toHomeFiles =
@@ -79,6 +80,12 @@ in
             "TERM" = "xterm-256color";
             "COLORTERM" = "truecolor";
           };
+        };
+
+        ### My machines
+        "VINCI" = mkSshCfg {
+          user = "aurelio";
+          idFile = "vinci";
         };
 
         ### TUM
