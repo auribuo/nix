@@ -1,0 +1,22 @@
+return {
+    "lua_ls",
+    "rust_analyzer",
+    "pyright",
+    "clangd",
+    "gopls",
+    "jsonls",
+    "jdtls",
+    "ols",
+    "glsl_analyzer",
+    "texlab",
+    -- "biome",
+    "html",
+    "vtsls",
+    "vue_ls",
+    "tailwindcss",
+    "nil_ls",
+    "just",
+    "ltex-plus",
+    "ruff",
+    "asm-lsp"
+}
