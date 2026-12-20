@@ -114,6 +114,7 @@ in
       "aurelio_ssh_github" = mkSecret { path = "github"; };
       "aurelio_ssh_gitsign" = mkSecret { path = "gitsign"; };
       "aurelio_ssh_vinci" = mkSecret { path = "vinci"; };
+      "aurelio_ssh_age" = mkSecret { path = "age"; };
 
       "aurelio_openvpn_limitis" = mkSecret {
         path = "limitis.ovpn";
