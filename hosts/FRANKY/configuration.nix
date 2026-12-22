@@ -9,12 +9,44 @@
     ../modules/wireguard.nix
   ];
 
+  environment.systemPackages = [ pkgs.sshfs ];
+
+  programs.fuse.userAllowOther = true;
+
+  fileSystems."/mnt/vinci" = {
+    device = "aurelio@192.168.178.53:/home/aurelio";
+    fsType = "fuse.sshfs";
+    options = [
+      "noauto"
+      "x-systemd.automount"
+      "x-systemd.idle-timeout=60"
+      "_netdev"
+      "allow_other"
+      "uid=1000"
+      "gid=1000"
+      "reconnect"
+      "ServerAliveInterval=15"
+      "ServerAliveCountMax=3"
+      "IdentityFile=/home/aurelio/.ssh/vinci"
+    ];
+  };
+
   boot = {
     loader = {
       systemd-boot.enable = true;
       efi.canTouchEfiVariables = true;
     };
     kernelPackages = pkgs.linuxPackages_latest;
+    kernel.sysctl = {
+      "vm.swappiness" = 180;
+      "vm.page-cluster" = 0;
+    };
+  };
+
+  zramSwap = {
+    enable = true;
+    algorithm = "zstd";
+    memoryPercent = 50;
   };
 
   networking = {
