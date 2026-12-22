@@ -113,6 +113,6 @@
           ];
         };
       };
-      templates = import ./templates;
+      templates = import ./templates/default.nix;
     };
 }
