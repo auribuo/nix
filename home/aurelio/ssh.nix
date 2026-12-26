@@ -203,7 +203,7 @@ in
   services.ssh-agent.enable = true;
   programs.git = {
     settings = {
-      # user.signingkey = "${keys.gitsign}";
+      user.signingkey = "~/.ssh/gitsign.pub";
       gpg.format = "ssh";
       gpg.ssh.allowedSignersFile = "/home/aurelio/.ssh/allowed_signers";
       commit.gpgsign = true;

@@ -7,8 +7,17 @@
       user = {
         name = "Aurelio Buonomo";
         email = "48835871+auribuo@users.noreply.github.com";
-        signingKey = "~/.ssh/gitsign.pub";
       };
+    };
+  };
+  programs.delta = {
+    enable = true;
+    enableGitIntegration = true;
+    options = {
+      navigate = true;
+      line-numbers = true;
+      side-by-side = true;
+      light = false;
     };
   };
 }
