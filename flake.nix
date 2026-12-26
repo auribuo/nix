@@ -29,13 +29,13 @@
       url = "github:DjLeChuck/nixos-foundryvtt";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    xmclib = {
+      url = "github:auribuo/xmclib";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     whatly = {
       url = "path:./thirdparty/whatly";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    xmclib = {
-      url = "path:./thirdparty/XMClib/";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     pob-redux = {
@@ -52,10 +52,10 @@
       whatly,
       luciole,
       qtengine,
-      xmclib,
       sops-nix,
       foundryvtt,
       pob-redux,
+      xmclib,
       ...
     }@inputs:
     let

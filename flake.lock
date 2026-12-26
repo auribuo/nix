@@ -250,14 +250,18 @@
         ]
       },
       "locked": {
-        "path": "./thirdparty/XMClib/",
-        "type": "path"
+        "lastModified": 1798281052,
+        "narHash": "sha256-hXKTwvndiudTk/z8DLYwEDKLw9Yr2xv7uCcVHV+YI58=",
+        "owner": "auribuo",
+        "repo": "xmclib",
+        "rev": "778f264361aca49fff2ad923160af8ec81b13517",
+        "type": "github"
       },
       "original": {
-        "path": "./thirdparty/XMClib/",
-        "type": "path"
-      },
-      "parent": []
+        "owner": "auribuo",
+        "repo": "xmclib",
+        "type": "github"
+      }
     }
   },
   "root": "root",
