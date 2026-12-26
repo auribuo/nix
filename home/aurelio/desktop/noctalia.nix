@@ -238,4 +238,12 @@ in
       };
     };
   };
+
+  gtk = {
+    gtk3.extraCss = ''@import url("noctalia.css");'';
+    gtk4 = {
+      theme = null;
+      extraCss = ''@import url("noctalia.css");'';
+    };
+  };
 }

@@ -1,4 +1,0 @@
-{ ... }:
-{
-  programs.noctalia.enable = true;
-}
