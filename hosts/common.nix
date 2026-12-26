@@ -47,6 +47,8 @@ in
 
     openvpn
     usbutils
+
+    python3
   ];
 
   security.sudo = {

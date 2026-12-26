@@ -1,4 +1,5 @@
 {
+  description = "auribuo's nixos config";
   inputs = {
     nixpkgs.url = "nixpkgs/nixos-unstable";
     home-manager = {
@@ -112,5 +113,6 @@
           ];
         };
       };
+      templates = import ./templates/default.nix;
     };
 }
