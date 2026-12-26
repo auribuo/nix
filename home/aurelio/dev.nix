@@ -4,6 +4,7 @@
     enable = true;
     settings = {
       init.defaultBranch = "main";
+      pull.rebase = false;
       user = {
         name = "Aurelio Buonomo";
         email = "48835871+auribuo@users.noreply.github.com";
