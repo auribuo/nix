@@ -14,6 +14,7 @@
     ./neovim.nix
     ./desktop
     ./gaming.nix
+    ./shell
     ./terminal.nix
     ./dev.nix
     ./ssh.nix
@@ -66,10 +67,5 @@
       name = "adw-gtk3-dark";
       package = pkgs.adw-gtk3;
     };
-    gtk4 = {
-      theme = null;
-      extraCss = ''@import url("noctalia.css");'';
-    };
-    gtk3.extraCss = ''@import url("noctalia.css");'';
   };
 }
